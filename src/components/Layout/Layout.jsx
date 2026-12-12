@@ -87,7 +87,7 @@ const Layout = () => {
                 to={item.to}
                 spy={true}
                 smooth={true}
-                offset={-72}
+                offset={-64}
                 duration={300}
                 activeClass="nav-active"
                 className="mobile-dropdown-link"
