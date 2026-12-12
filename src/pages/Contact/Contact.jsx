@@ -23,10 +23,17 @@ const Contact = () => {
     setLoading(true);
     setStatus({ type: "", text: "" });
 
+    const cleanName = name.trim();
+    const cleanEmail = email.trim();
+    const cleanMessage = message.trim();
+
     const templateParams = {
-      from_name: name,
-      from_email: email,
-      message,
+      from_name: cleanName,
+      name: cleanName,
+      from_email: cleanEmail,
+      email: cleanEmail,
+      reply_to: cleanEmail,
+      message: `${cleanMessage}\n\n---\nSender Name: ${cleanName}\nSender Email: ${cleanEmail}`,
     };
 
     emailjs
