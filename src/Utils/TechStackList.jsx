@@ -2,7 +2,7 @@ import React from "react"
 import { BsFiletypeHtml, BsFiletypeCss, BsBootstrap } from "react-icons/bs";
 import { FaNodeJs } from "react-icons/fa";
 import { VscVscode } from "react-icons/vsc";
-import { SiPostman } from "react-icons/si";
+import { SiPostman, SiPostgresql } from "react-icons/si";
 import { DiMongodb } from "react-icons/di";
 import {
   SiJavascript,
@@ -76,24 +76,28 @@ export const TechStackList = [
     name: "SQL ",
     icon: SiMysql,
   },
-  
   {
     _id: 12,
+    name: "PostgreSQL",
+    icon: SiPostgresql,
+  },
+  {
+    _id: 13,
     name: "Git / Github ",
     icon: SiGithub,
   },
    {
-    _id: 13,
+    _id: 14,
     name: "VS Code ",
     icon: VscVscode ,
   },
   {
-    _id: 14,
+    _id: 15,
     name: "PostMan",
     icon: SiPostman,
   },
    {
-    _id: 15,
+    _id: 16,
     name: "MongoCompass",
     icon: SiMongodb,
   },
