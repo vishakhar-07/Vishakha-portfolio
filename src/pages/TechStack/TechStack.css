@@ -1,0 +1,52 @@
+.techstack-section {
+  padding: 40px 0;
+}
+
+.tech-card {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 14px;
+  background-color: #ffffff;
+  border: 1px solid #e4e4e7;
+  border-radius: 12px;
+  color: #18181b;
+  cursor: default;
+  transition: transform 0.25s cubic-bezier(0.16, 1, 0.3, 1),
+              background-color 0.25s ease,
+              color 0.25s ease,
+              border-color 0.25s ease,
+              box-shadow 0.25s ease;
+}
+
+.tech-card:hover {
+  background-color: #111111;
+  color: #ffffff;
+  border-color: #111111;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+}
+
+.tech-icon {
+  font-size: 1.4rem;
+  flex-shrink: 0;
+}
+
+.tech-name {
+  font-size: 0.92rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+#dark .tech-card {
+  background-color: #141417;
+  border-color: #27272a;
+  color: #f4f4f5;
+}
+
+#dark .tech-card:hover {
+  background-color: #ffffff;
+  color: #111111;
+  border-color: #ffffff;
+}
