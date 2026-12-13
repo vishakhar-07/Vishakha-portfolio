@@ -83,7 +83,7 @@ const SideRails = () => {
             <BsGithub size={16} />
           </a>
           <a
-            href="https://api.whatsapp.com/send?phone=8103191711"
+            href="https://api.whatsapp.com/send?phone=918103191711"
             target="_blank"
             rel="noreferrer"
             aria-label="WhatsApp"

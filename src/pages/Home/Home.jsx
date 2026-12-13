@@ -41,7 +41,7 @@ const Home = () => {
         <div className="hero-actions hero-anim-4">
           <a
             className="hero-btn-primary"
-            href="https://api.whatsapp.com/send?phone=8103191711"
+            href="https://api.whatsapp.com/send?phone=918103191711"
             rel="noreferrer"
             target="_blank"
           >

@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import "./Contact.css";
 import { BsGithub, BsLinkedin } from "react-icons/bs";
 import { FaWhatsapp } from "react-icons/fa";
-import { FiMail, FiMapPin, FiSend } from "react-icons/fi";
+import { FiMail, FiMapPin, FiPhone, FiSend } from "react-icons/fi";
 import emailjs from "@emailjs/browser";
 
 const Contact = () => {
@@ -94,6 +94,16 @@ const Contact = () => {
               </a>
             </div>
 
+            <div className="contact-meta">
+              <FiPhone size={16} />
+              <a
+                href="tel:+918103191711"
+                style={{ color: "inherit", textDecoration: "none" }}
+              >
+                +918103191711
+              </a>
+            </div>
+
             <div className="contact-social-links">
               <a
                 href="https://www.linkedin.com/in/vishakha-rathod-developer?utm_source=share_via&utm_content=profile&utm_medium=member_android"
@@ -112,7 +122,7 @@ const Contact = () => {
                 <BsGithub size={18} /> GitHub
               </a>
               <a
-                href="https://api.whatsapp.com/send?phone=8103191711"
+                href="https://api.whatsapp.com/send?phone=918103191711"
                 target="_blank"
                 rel="noreferrer"
                 aria-label="WhatsApp"
